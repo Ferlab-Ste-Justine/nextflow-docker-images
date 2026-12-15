@@ -13,6 +13,11 @@ not included in the base nextflow image.
 ### BCFtools
 This docker image is designed to represent BCFtools with the addition of having FUSE (specifically the `fusermount` binary) available to mount the Fusion filesystem.
 
+### slivar-rs
+This docker image contains [slivar-rs](https://github.com/dmorais/Slivar-rs), a Rust port of slivar, together with BCFtools.
+The binary is available as `slivar-rs`, and as `slivar`, the name our pipelines call.
+It does not include FUSE, so it does not support the Fusion filesystem.
+
 
 ## Local Testing Commands
 
