@@ -18,6 +18,11 @@ This docker image contains [slivar-rs](https://github.com/dmorais/Slivar-rs), a 
 The binary is available as `slivar-rs`, and as `slivar`, the name our pipelines call.
 It does not include FUSE, so it does not support the Fusion filesystem.
 
+### lucigvsnapshot
+This docker image contains [IGV](https://igv.org) and a virtual display (Xvfb), to take pictures of alignments without a screen:
+`xvfb-run --auto-servernum igv.sh -b batch.txt`. IGV comes with its own Java.
+It does not include FUSE, so it does not support the Fusion filesystem.
+
 
 ## Local Testing Commands
 
